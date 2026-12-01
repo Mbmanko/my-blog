@@ -25,7 +25,10 @@ export default function Home() {
       {/* Header */}
       <header className="border-b border-slate-200">
         <nav className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
-          <a href="/" className="text-xl font-bold">My Blog</a>
+          <a href="/" className="flex items-center gap-2 text-xl font-bold text-sky-900">
+  <span>🦋</span>
+  <span>The BlueButterfly</span>
+</a>
           <div className="flex gap-6 text-sm text-slate-600">
             <a href="/" className="hover:text-slate-900">Home</a>
             <a href="/about" className="hover:text-slate-900">About</a>
@@ -35,20 +38,25 @@ export default function Home() {
       </header>
 
       {/* Hero */}
-      <section className="mx-auto max-w-5xl px-6 py-20 text-center">
-        <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
-          Stories, ideas, and lessons worth sharing
-        </h1>
-        <p className="mx-auto mt-4 max-w-xl text-lg text-slate-600">
-          Welcome to my corner of the internet. Fresh posts on what I am learning and building.
-        </p>
-        <a
-          href="#latest"
-          className="mt-8 inline-block rounded-full bg-slate-900 px-6 py-3 text-sm font-medium text-white hover:bg-slate-700"
-        >
-          Read latest posts
-        </a>
-      </section>
+      <section className="bg-gradient-to-b from-sky-50 to-white">
+  <div className="mx-auto max-w-5xl px-6 py-20 text-center">
+    <p className="text-sm font-medium uppercase tracking-widest text-sky-600">
+      Many Voices, Mixed Ink
+    </p>
+    <h1 className="mt-4 text-4xl font-bold tracking-tight text-sky-950 sm:text-5xl">
+      Poems, stories, ideas, and everything in between
+    </h1>
+    <p className="mx-auto mt-4 max-w-xl text-lg text-slate-600">
+      Real life stories, tech, motivation, book reviews, and a little love for animals.
+    </p>
+    <a
+      href="#latest"
+      className="mt-8 inline-block rounded-full bg-sky-700 px-6 py-3 text-sm font-medium text-white hover:bg-sky-800"
+    >
+      Read latest posts
+    </a>
+  </div>
+</section>
 
       {/* Latest posts */}
       <section id="latest" className="mx-auto max-w-5xl px-6 pb-20">
@@ -72,8 +80,8 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="border-t border-slate-200 py-8 text-center text-sm text-slate-500">
-        © 2026 My Blog. All rights reserved.
-      </footer>
+  🦋 © 2026 The BlueButterfly. Many Voices, Mixed Ink.
+</footer>
     </div>
   );
 }
